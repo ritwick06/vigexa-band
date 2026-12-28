@@ -22,6 +22,8 @@ Custom ESP32-S3 smart safety and health wearable band featuring biometric monito
 
 4-layer FR-4 PCB (`42.0 × 35.0 mm`, `R = 6.5 mm`) with a full 4-layer copper-free RF keepout under the `ESP32-S3` antenna and zero DRC errors.
 
+- **KiCad 10 PCB layout:** [`pcb/vigexa-band.kicad_pcb`](pcb/vigexa-band.kicad_pcb)
+
 <table>
   <tr>
     <th align="center">Front (Top Side)</th>
@@ -35,7 +37,7 @@ Custom ESP32-S3 smart safety and health wearable band featuring biometric monito
 
 ## Schematics
 
-This repository intentionally publishes **only the hardware schematics** and visual renders.
+This repository publishes the hardware schematics, 4-layer KiCad PCB layout, and visual renders (manufacturing Gerbers, BOMs, and enclosure CAD files are kept private).
 
 - **View in browser:** [`schematics/vigexa-band-schematics.pdf`](schematics/vigexa-band-schematics.pdf)
 - **KiCad 10 source sheets:**
@@ -54,6 +56,8 @@ vigexa-band/
 │   ├── watch_assembled.png
 │   ├── pcb_front.png
 │   └── pcb_back.png
+├── pcb/
+│   └── vigexa-band.kicad_pcb
 └── schematics/
     ├── vigexa-band-schematics.pdf
     ├── vigexa-band.kicad_sch
